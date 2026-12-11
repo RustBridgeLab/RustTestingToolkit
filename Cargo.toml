@@ -1,0 +1,12 @@
+[package]
+name = "rust-testing-toolkit"
+version = "0.1.0"
+edition = "2021"
+description = "A small Rust engineering sample demonstrating unit, integration, and CI testing."
+license = "MIT"
+repository = "https://github.com/RustBridgeLab/RustTestingToolkit"
+readme = "README.md"
+
+[lib]
+name = "rust_testing_toolkit"
+path = "src/lib.rs"
